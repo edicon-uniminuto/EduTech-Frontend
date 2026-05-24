@@ -1,0 +1,41 @@
+/* Estilos globales para la Plataforma EduTech */
+
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-poppins: 'Poppins', sans-serif;
+  
+  --color-primary: #0D3B66;
+  --color-accent: #FFC300;
+  --color-secondary: #FFD966;
+  --color-dark: #081F3F;
+}
+
+/* Custom scrollbars for messages and sidebars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom transitions and highlights */
+a, button {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.active-nav {
+  box-shadow: 0 4px 12px rgba(255, 195, 0, 0.15);
+}
